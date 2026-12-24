@@ -28,6 +28,10 @@ h3{font-size:18px; margin:32px 0 12px}
 p{margin:0 0 16px}
 a{color:var(--main)}
 .nb{display:inline-block}
+mark{background:linear-gradient(transparent 60%,#ffe58a 60%); color:inherit; font-weight:700}
+.em{color:var(--main); font-weight:700}
+.red{color:#d0111b; font-weight:700}
+.bar.key .num{color:#d0111b}
 .note{font-size:13px; line-height:1.7; color:var(--sub)}
 
 .pr{padding-top:14px; padding-bottom:14px; background:#fff; border-bottom:1px solid var(--line)}
@@ -178,23 +182,23 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow); outline-o
     <h2><span class="nb">こんな状態が</span><span class="nb">続いていませんか</span></h2>
     <div class="photo"><img src="img/night_building.jpg" width="1100" height="618" alt="" loading="lazy"></div>
     <ul class="worry">
-      <li><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg>土曜も現場が動いていて、休んだ気がしない</li>
-      <li><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg>日中は現場、書類は夕方から。帰る時間が読めない</li>
-      <li><svg class="ico" aria-hidden="true"><use href="#i-people"/></svg>人が足りず、休むと誰かに負担がいく</li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg><span>土曜も現場が動いていて、<span class="red">休んだ気がしない</span></span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg><span>日中は現場、書類は夕方から。<span class="red">帰る時間が読めない</span></span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-people"/></svg><span>人が足りず、<span class="red">休むと誰かに負担がいく</span></span></li>
     </ul>
-    <p>「もう施工管理は無理かも」と感じても不思議ではありません。ただ、同じ施工管理でも、休みの取れ方は会社によって違います。</p>
+    <p>「もう施工管理は無理かも」と感じても不思議ではありません。ただ、同じ施工管理でも、<mark><span class="red">休みの取れ方は会社によって違います</span></mark>。</p>
   </section>
 
   <section id="kiriwake">
-    <h2><span class="nb">「週休2日」の割合は、</span><span class="nb">67.0%と21.6%</span></h2>
-    <p>国土交通省の調査で、技術者が平均して「4週8休（週休2日）以上」休めていると答えた建設会社の割合です。</p>
+    <h2><span class="nb">「週休2日」の割合は、</span><span class="nb"><span class="red">67.0%</span>と<span class="red">21.6%</span></span></h2>
+    <p>国土交通省の調査で、技術者が平均して<span class="em">「4週8休（週休2日）以上」休めている</span>と答えた建設会社の割合です。</p>
     <dl class="bars">
       <div class="bar key"><dt>公共工事がほとんどの会社</dt><dd><span class="track"><span class="fill" style="width:67%"></span></span><span class="num">67.0%</span></dd></div>
       <div class="bar"><dt>民間工事がほとんどの会社</dt><dd><span class="track"><span class="fill" style="width:21.6%"></span></span><span class="num">21.6%</span></dd></div>
       <div class="bar"><dt>全体</dt><dd><span class="track"><span class="fill" style="width:38.5%"></span></span><span class="num">38.5%</span></dd></div>
     </dl>
     <p class="note">※国土交通省「令和7年度 適正な工期設定による働き方改革の推進に関する調査」より。会社の回答をもとにした割合で、公共工事中心の会社なら必ず休めるという意味ではありません。</p>
-    <p class="point">施工管理を続けたまま、休み方を変えられる可能性はあります。</p>
+    <p class="point">施工管理を続けたまま、<span class="red">休み方を変えられる可能性</span>はあります。</p>
 
     <h3>会社を変えると、<span class="nb">解決しやすい悩み・</span><span class="nb">残りやすい悩み</span></h3>
     <div class="split">
@@ -217,8 +221,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow); outline-o
         </ul>
       </div>
     </div>
-    <p><b>「解決しやすい」が多い人</b>は、同じ施工管理で会社を変える選択肢があります。</p>
-    <p><b>「残りやすい」が多い人</b>は、会社を変えても同じ悩みが残るかもしれません。別の職種も含めて考えたほうがよさそうです。</p>
+    <p><span class="em">「解決しやすい」が多い人</span>は、<mark>同じ施工管理で会社を変える選択肢</mark>があります。</p>
+    <p><span class="em">「残りやすい」が多い人</span>は、会社を変えても同じ悩みが残るかもしれません。<mark>別の職種も含めて考えたほうがよさそうです。</mark></p>
     <p class="note">※一般的な傾向を当サイトで整理したものです。実際の働き方は会社や現場によって異なります。</p>
   </section>
 
@@ -233,9 +237,9 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow); outline-o
     </div>
     <div class="law">
       <h3>残業には法律の上限があります</h3>
-      <p>建設業にも、2024年4月から時間外労働の上限規制が適用されています。原則は<b>月45時間・年360時間</b>です。</p>
-      <p>臨時的な特別の事情があり、労使で合意した場合でも、年720時間以内などの上限があります（災害の復旧・復興の事業には一部例外あり）。</p>
-      <p>今の残業がこれを大きく超えているなら、転職とは別に、労働基準監督署などへの相談も考えてみてください。</p>
+      <p>建設業にも、2024年4月から時間外労働の上限規制が適用されています。原則は<mark><span class="red">月45時間・年360時間</span></mark>です。</p>
+      <p>臨時的な特別の事情があり、労使で合意した場合でも、<span class="em">年720時間以内</span>などの上限があります（災害の復旧・復興の事業には一部例外あり）。</p>
+      <p>今の残業がこれを大きく超えているなら、転職とは別に、<span class="em">労働基準監督署などへの相談</span>も考えてみてください。</p>
       <p class="note">※出典：厚生労働省「建設業従事者の長時間労働改善に向けたポータルサイト」</p>
     </div>
   </section>
@@ -243,9 +247,9 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow); outline-o
   <section>
     <h2><span class="nb">会社を変えるなら、</span><span class="nb">求人票のここを見る</span></h2>
     <ul class="points">
-      <li><svg class="ico" aria-hidden="true"><use href="#i-days"/></svg><span><b>休日</b>「週休2日制」か「完全週休2日制」か。「週休2日制」だけだと、毎週2日休めるとは限りません。</span></li>
-      <li><svg class="ico" aria-hidden="true"><use href="#i-year"/></svg><span><b>年間休日</b>何日あるか。土曜出勤がある場合、振替休日は取れているか。</span></li>
-      <li><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span><b>残業</b>月平均の時間。固定残業代がある場合は、何時間分か。</span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-days"/></svg><span><b>休日</b>「週休2日制」か「完全週休2日制」か。<mark>「週休2日制」だけだと、<span class="red">毎週2日休めるとは限りません。</span></mark></span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-year"/></svg><span><b>年間休日</b>何日あるか。土曜出勤がある場合、<span class="em">振替休日は取れているか</span>。</span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span><b>残業</b>月平均の時間。固定残業代がある場合は、<span class="em">何時間分か</span>。</span></li>
       <li><svg class="ico" aria-hidden="true"><use href="#i-crane"/></svg><span><b>工事の種類</b>公共と民間、どちらが中心か。</span></li>
       <li><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg><span><b>担当現場の数</b>1人で同時にいくつ持つか。</span></li>
       <li><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg><span><b>移動</b>転勤の有無、担当エリア、直行直帰ができるか。</span></li>
@@ -254,19 +258,19 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow); outline-o
 
   <section>
     <h2><span class="nb">求人票だけでは</span><span class="nb">分からないこともある</span></h2>
-    <p>「休日出勤の振替は本当に取れているか」「1人で何現場持つのか」。気になっても、応募先に直接は聞きにくいものです。</p>
-    <p>そういうときは、間に入って確認してくれる転職支援サービスを使う方法があります。</p>
+    <p>「休日出勤の振替は本当に取れているか」「1人で何現場持つのか」。気になっても、<span class="red">応募先に直接は聞きにくい</span>ものです。</p>
+    <p>そういうときは、<mark>間に入って確認してくれる転職支援サービス</mark>を使う方法があります。</p>
   </section>
 
   <section id="service">
     <h2><span class="nb">施工管理の求人を扱う</span><span class="nb">「レバジョブ」</span></h2>
     <p>レバジョブは、施工管理やドライバーなどの求人を扱う転職支援サービスです。運営はレバレジーズ株式会社です。</p>
     <ul class="feature">
-      <li><b>無料で使える</b>登録から入社まで、費用はかかりません。</li>
-      <li><b>聞きにくいことを確認してもらえる</b>企業に直接聞きにくいことや細かい条件は、アドバイザーが間に入って確認します。</li>
-      <li><b>在職中でも進めやすい</b>面接の日程調整や、履歴書・面接の準備をサポートしてもらえます。</li>
+      <li><b>無料で使える</b><mark>登録から入社まで、<span class="red">費用はかかりません。</span></mark></li>
+      <li><b>聞きにくいことを確認してもらえる</b>企業に直接聞きにくいことや細かい条件は、<mark>アドバイザーが間に入って確認</mark>します。</li>
+      <li><b>在職中でも進めやすい</b><span class="em">面接の日程調整</span>や、<span class="em">履歴書・面接の準備</span>をサポートしてもらえます。</li>
     </ul>
-    <p>扱っているのは、原則として正社員の求人です。</p>
+    <p>扱っているのは、原則として<span class="em">正社員の求人</span>です。</p>
     <p class="note">※サービス内容は2026年12月24日時点の公式サイトの情報をもとにしています。希望に合う求人の紹介や、転職の成功を保証するものではありません。</p>
   </section>
 
@@ -295,13 +299,13 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow); outline-o
   <section>
     <h2>登録したあとの流れ</h2>
     <ol class="flow">
-      <li><b>公式サイトのフォームから登録</b>希望の業界で「建設業界」を選びます。</li>
-      <li><b>電話やメールで確認</b>担当者から連絡が来ます。休日や残業など、譲れない条件を伝えましょう。</li>
+      <li><b>公式サイトのフォームから登録</b>希望の業界で<span class="em">「建設業界」</span>を選びます。</li>
+      <li><b>電話やメールで確認</b>担当者から連絡が来ます。休日や残業など、<mark>譲れない条件</mark>を伝えましょう。</li>
       <li><b>求人の紹介</b>希望をもとに提案してもらいます。</li>
       <li><b>書類・面接</b>応募するか決めて、選考へ進みます。</li>
     </ol>
     <div class="tip">
-      <b>電話に出やすい時間に登録するのがおすすめです。</b>
+      <b><span class="red">電話に出やすい時間</span>に登録するのがおすすめです。</b>
       <p>担当者からの連絡で登録内容を確認して、そこから求人の紹介に進みます。</p>
     </div>
     <h3>電話の前にメモしておくと<span class="nb">早い3つ</span></h3>
@@ -324,7 +328,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow); outline-o
   <section class="cta" data-cta="2">
     <div class="photo"><img src="img/park.jpg" width="1100" height="618" alt="" loading="lazy"></div>
     <h2><span class="nb">辞めるかどうかは、</span><span class="nb">選択肢を見てから</span><span class="nb">決めても遅くない</span></h2>
-    <p>「施工管理が合わない」のか、「今の会社が合わない」のか。ほかの職場の条件を知ると、判断しやすくなります。</p>
+    <p>「施工管理が合わない」のか、「今の会社が合わない」のか。<mark>ほかの職場の条件を知ると、判断しやすくなります。</mark></p>
   </section>
 
   <footer>
